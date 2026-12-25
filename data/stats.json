@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "pages": {
     "github": {
-      "Public repos": "16",
+      "Public repos": "17",
       "Stars": "2",
       "Followers": "1",
       "about-me stars": "0",
@@ -21,7 +21,8 @@
       "read stars": "0",
       "oss-radar- stars": "0",
       "AurtMix-clone stars": "0",
-      "TRY-vs stars": "1"
+      "TRY-vs stars": "1",
+      "oss-scanner stars": "0"
     }
   }
 }
